@@ -1203,34 +1203,6 @@ based on the<br/>
 </tr></table></section>
 
 <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="2d1824c3-9216-4847-b736-2f03cceb2919"><h1>Principles → Enforced Guardrails</h1></a>
-<!-- Layout:ImageRight -->
-<!-- ContentItem:957031a2-e493-44f7-b8d1-3ce515c115a5 -->
-<!-- ContentItem:79e68706-090b-4257-8e8f-26988011e9a4 -->
-<aside class="notes"><p>Unit tests are useful for protecting application behavior, especially business rules. They do not consistently protect architectural invariants.
-The Critical Cs framework makes architectural expectations explicit.  Existing tools can turn those principles into repeatable checks. AST-based rules can enforce dependency, layering, and naming boundaries, while linters, compilers, ArchUnit, Semgrep, and similar tools provide other forms of early enforcement.
-These checks are useful for both human and AI-assisted development. The machine-readable framework helps people and tools identify candidate guardrails, but teams must translate principles into configured checks that run consistently.</p>
-</aside>
-<table><tr><td style="vertical-align:top;">
-<ul>
-<li>Unit tests validate behavior and business rules.</li>
-<li>Validations also needed for architectural principles.
-<ul>
-<li>Critical Cs expose desired principles.</li>
-</ul>
-</li>
-</ul>
-<hr />
-<p>What can turn desired principles into enforceable<br/>
-guardrails for human and machine development?</p>
-
-</td>
-<td style="text-align: left;">
-<img src="img/79e68706-090b-4257-8e8f-26988011e9a4.png" alt="BuildingGuardrails-800x800.png" />
-</td>
-</tr></table></section>
-
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
 <a id="52af9f2a-c195-46d3-9cc0-f62e6aa55ad7"><h1>Tools for Building Guardrails</h1></a>
 <!-- Layout:ImageRight -->
 <!-- ContentItem:68ee4972-7128-4d49-a2f7-3e82fea7433f -->
@@ -1299,43 +1271,31 @@ As introduced on the previous slide, tools can inspect code structures like thes
 
 
 <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-
-<a id="cc449875-4eeb-4c16-8f17-9f0d31cefc8e"><h1>Recommendations</h1></a>
-<!-- Layout:FullPage -->
-
-</section>
-
-
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="5c3f5d33-4df7-4bde-a9fb-412b2a0b9475"><h1>Imagine Freely, Test w/ Guardrails</h1></a>
+<a id="ff80e3ab-f7c9-44ed-b5b4-55a9db6a19f4"><h1>Recommendations</h1></a>
 <!-- Layout:ImageRight -->
-<!-- ContentItem:60bdec7b-625e-44f4-8854-b9961cdbf97d -->
+<!-- ContentItem:833d86c1-ebf8-41f3-aadc-b328f35da9ff -->
 <!-- ContentItem:f7714c4e-f19d-4c98-8122-ac78c22f1161 -->
-<aside class="notes"><p>The guardrail is not conventional thinking; it is the requirement that an idea expose itself to a test. Feynman's cycle protects us from our own cleverness because an elegant explanation still has to survive comparison with observation. This parallels Goddard: his unconventional rocket idea was free to challenge assumptions, while immutable physics and experiments determined whether it worked. Goddard tested a mechanism; Feynman's process tests proposed laws. In both cases, evidence makes bold thinking trustworthy.</p>
+<aside class="notes"><p>Give people and AI room to propose unconventional ideas, but require those ideas to face tests and evidence. As with Goddard and Feynman, creativity and validation work together.
+Before automating a guardrail, review the work yourself to identify recurring mistakes and important risks. Prioritize checks that address those risks rather than assuming every decision can be automated.
+A guardrail must remain active to protect an invariant. Require checks before changes can merge, protect their configuration, and review deliberate rule changes and exceptions. Removing an analyzer does not fix the violation it was meant to detect.</p>
 </aside>
 <table><tr><td style="vertical-align:top;">
 <ul>
 <li>Imagine freely
 <ul>
-<li>Propose explanations beyond convention.</li>
+<li>Test ideas against evidence</li>
 </ul>
 </li>
-<li>Make each idea testable
+<li>Understand before you automate
 <ul>
-<li>Derive predicted consequences</li>
+<li>Document what is important to you</li>
+<li>Identify recurring mistakes and prioritize risks</li>
 </ul>
 </li>
-<li>Let evidence decide
+<li>Build resilient guardrails
 <ul>
-<li>Elegance doesn't change anything</li>
-<li>Who proposed it is immaterial</li>
-<li>Cleverness or derision doesn't matter</li>
-</ul>
-</li>
-<li>Similar Processes - Similar Guardrails
-<ul>
-<li>Goddard tested rocket propulsion in a vacuum.</li>
-<li>Feynman tested laws against observation.</li>
+<li>Protect required checks from accidental removal</li>
+<li>Review rule changes and exceptions</li>
 </ul>
 </li>
 </ul>
@@ -1343,80 +1303,6 @@ As introduced on the previous slide, tools can inspect code structures like thes
 </td>
 <td style="text-align: left;">
 <img src="img/f7714c4e-f19d-4c98-8122-ac78c22f1161.png" alt="Dual Portrait Panels - Slightly Older - 800x800.png" />
-</td>
-</tr></table></section>
-
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="2450406c-7441-4ab2-bf5a-4987ecfdf792"><h1>Understand Before You Automate</h1></a>
-<!-- Layout:ImageRight -->
-<!-- ContentItem:bad576a3-3295-4e08-ae77-92f3d407c594 -->
-<!-- ContentItem:c7f87ec0-48c2-483e-b005-bd7b0715f202 -->
-<aside class="notes"><p>The more we automate deterministically, the higher the probability of
-success. That said, we can't automate everything so we should automate
-our top priorities first.</p>
-<p>Reviewing AI-generated work yourself shows which mistakes recur in your
-project, which checks catch them, and which outputs rarely need edits.
-An output can still carry risk even if it rarely needs correction.</p>
-</aside>
-<table><tr><td style="vertical-align:top;">
-<ul>
-<li>What mistakes recur?</li>
-<li>What do I always review?</li>
-<li>Which architectural rules do I enforce?</li>
-<li>Which tests catch the most problems?</li>
-<li>Which outputs rarely need edits?</li>
-<li>Which risks still need safeguards?</li>
-</ul>
-
-</td>
-<td style="text-align: left;">
-<img src="img/c7f87ec0-48c2-483e-b005-bd7b0715f202.png" alt="Craftsman Crafting - 800x800.png" />
-</td>
-</tr></table></section>
-
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="8f16261d-7a29-448b-9e51-95a5b29b031d"><h1>Build Resilient Guardrails</h1></a>
-<!-- Layout:ImageRight -->
-<!-- ContentItem:2b720843-8e76-4bf2-b238-6baf2fc70ad3 -->
-<!-- ContentItem:6bad0ca9-2493-43a4-ae9d-26e040d86e23 -->
-<aside class="notes"><p>A guardrail only protects an invariant while it remains active. Removing an analyzer or suppressing its diagnostic may clear a failure without correcting the architectural violation. This can happen in human or AI-generated changes, even when the intent is simply to get a build passing.
-Make bypass difficult by requiring checks before changes can merge and protecting the configuration that runs them. A change should not be able to disable its own checks without explicit review. This keeps enforcement from disappearing accidentally or as a side effect of a proposed fix.
-Rules can still be wrong or need to evolve. Review changes to the rules and deliberate exceptions separately from whether the code passes. Engineers remain accountable for both the invariant and its enforcement.</p>
-</aside>
-<table><tr><td style="vertical-align:top;">
-<ul>
-<li>Make accidental bypass difficult</li>
-<li>Removing the analyzer is not a fix</li>
-<li>Require checks before changes can merge</li>
-<li>Review rule changes and exceptions explicitly</li>
-</ul>
-
-</td>
-<td style="text-align: left;">
-<img src="img/6bad0ca9-2493-43a4-ae9d-26e040d86e23.png" alt="Guardrail-Sabotage-800x800.png" />
-</td>
-</tr></table></section>
-
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="d9991721-24c1-4085-9990-fd66c3f1e62e"><h1>Own the Guardrails</h1></a>
-<!-- Layout:ImageRight -->
-<!-- ContentItem:f5921305-9cb3-4e11-98a2-2c0cea40b964 -->
-<!-- ContentItem:1c87d142-d1d9-4a00-8089-2603bf454814 -->
-<aside class="notes"><p>Our jobs have changed over the last few years. Instead of moving
-to us all being managers of AI teams, I believe we need to move
-to being the architects of those teams.</p>
-</aside>
-<table><tr><td style="vertical-align:top;">
-<ul>
-<li>Use the Critical Cs to identify invariants</li>
-<li>Make constraints explicit and testable</li>
-<li>Automate enforcement for human and AI changes</li>
-<li>Own the results and refine the guardrails</li>
-</ul>
-
-</td>
-<td style="text-align: left;">
-<img src="img/1c87d142-d1d9-4a00-8089-2603bf454814.png" alt="Barry-Architect-Building-Guardrails-800x800.png" />
 </td>
 </tr></table></section>
 
@@ -1451,9 +1337,32 @@ formal model would not replace checking the implemented system.</p>
 
 
 <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="621674a5-58f8-47fd-bdf2-f09dffddf9ec"><h1>Resources</h1></a>
+<a id="d9991721-24c1-4085-9990-fd66c3f1e62e"><h1>Architect the Guardrails</h1></a>
 <!-- Layout:ImageRight -->
-<!-- ContentItem:d2690f53-f1ad-4bce-918c-3fa5acd933a1 -->
+<!-- ContentItem:f5921305-9cb3-4e11-98a2-2c0cea40b964 -->
+<!-- ContentItem:1c87d142-d1d9-4a00-8089-2603bf454814 -->
+<aside class="notes"><p>Our jobs have changed over the last few years. Instead of moving
+to us all being managers of AI teams, I believe we need to move
+to being the architects of those teams.</p>
+</aside>
+<table><tr><td style="vertical-align:top;">
+<ul>
+<li>Use the Critical Cs to identify invariants</li>
+<li>Make constraints explicit and testable</li>
+<li>Automate enforcement for human and AI changes</li>
+<li>Own the results and refine the guardrails</li>
+</ul>
+
+</td>
+<td style="text-align: left;">
+<img src="img/1c87d142-d1d9-4a00-8089-2603bf454814.png" alt="Barry-Architect-Building-Guardrails-800x800.png" />
+</td>
+</tr></table></section>
+
+<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
+<a id="83c8e15c-1e6f-45e8-ba7c-d7fda031d647"><h1>Resources</h1></a>
+<!-- Layout:ImageRight -->
+<!-- ContentItem:3bf805b1-2fe1-45d2-b77b-0013f1f355f0 -->
 <!-- ContentItem:bdc39acc-279b-ccaa-f87c-27b72aaee6ad -->
 
 <table><tr><td style="vertical-align:top;">
