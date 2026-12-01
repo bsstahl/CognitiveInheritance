@@ -182,7 +182,11 @@ high schools&quot;</strong> - The New York Times, January 1920</p>
 <!-- Layout:ImageRight -->
 <!-- ContentItem:5ea32156-ece7-4629-9737-f6d8434ec6d4 -->
 <!-- ContentItem:e24a7828-09c8-4765-acb7-3dacb6cd4830 -->
-<aside class="notes"><p>Goddard's breakthroughs followed an engineering loop. Propose a theory outside of conventional wisdom, compute what that predicts from Newton's 3rd law and conservation of momentum, compare that with experiments, then  iteratively build on those results, ultimately resulting in the Apollo  space program and a rare apology from the NYT.</p>
+<aside class="notes"><p>Goddard's breakthroughs followed an engineering loop.</p>
+<ol>
+<li>Propose a theory outside of conventional wisdom 2. Compute what that predicts from Newton's 3rd law and conservation of momentum 3. Compare that with experiments 4. Iteratively build on those results
+Ultimately resulting in the Apollo space program and a rare apology from the NYT.</li>
+</ol>
 </aside>
 <table><tr><td style="vertical-align:top;">
 <ul>
@@ -361,8 +365,9 @@ is not of known origin. Let's consider some possible explanations:</p>
 <!-- Layout:ImageRight -->
 <!-- ContentItem:0309625d-2a65-4740-b150-54c4ccd81909 -->
 <!-- ContentItem:3d178948-f79f-4e93-8976-812eb89612e4 -->
-<aside class="notes"><p>These examples do not constrain the first guess. Goddard's experiment came at the end of the loop: compare predictions with immutable physics, then keep, revise, or discard the idea. Feynman's cycle likewise lets a guess start freely, then asks whether a testable prediction survives comparison with observation through the scientific method.
-AI changes the scale and speed of generation, not the presence of understanding: it brings no context, intent, or comprehension of its own. Software has no natural boundary beyond the runtime. We must intentionally define and automate the boundaries our tools and organizations need.</p>
+<aside class="notes"><p>When AIs generate code (their hypothesis as to what is needed) we need
+to have experiments ready to falsify their hypotheses. We need to define
+testable predictions of consequences, and enforce them.</p>
 </aside>
 <table><tr><td style="vertical-align:top;">
 <ul>
@@ -698,72 +703,6 @@ obey the system's rules for that data.</p>
 </tr></table></section>
 
 <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="6dd32506-de37-4800-a7b1-266ff15b850c"><h1>Eventual Consistency</h1></a>
-<!-- Layout:ImageRight -->
-<!-- ContentItem:62adcbf3-3b17-44f5-85e6-9264f4eeb793 -->
-<!-- ContentItem:0ff622c5-ac26-4de3-b88d-ca635d57cf7b -->
-
-<table><tr><td style="vertical-align:top;">
-<blockquote>
-<p>Eliminates temporal coupling</p>
-</blockquote>
-<ul>
-<li><p>Enables Patterns &amp; Practices that can improve</p>
-<ul>
-<li>Resiliency &amp; Fault Tolerance
-<ul>
-<li>Failures are isolated and self-healing</li>
-</ul>
-</li>
-<li>Maintainability &amp; Extensibility
-<ul>
-<li>Easier to change individual components without disrupting others</li>
-</ul>
-</li>
-<li>Performance &amp; Scalability
-<ul>
-<li>Components operate and scale independently</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-
-</td>
-<td style="text-align: left;">
-<img src="img/0ff622c5-ac26-4de3-b88d-ca635d57cf7b.jpg" alt="Eventual Consistency 800x800.jpg" />
-</td>
-</tr></table></section>
-
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="355cd002-e398-43d5-99cc-eb46495f7527"><h1>Store &amp; Forward</h1></a>
-<!-- Layout:ImageRight -->
-<!-- ContentItem:be500c66-beb1-4d2f-a3c5-0ddbb134d078 -->
-<!-- ContentItem:90f00558-d88f-4a30-a76e-18be93432c1d -->
-<aside class="notes"><p>Embracing <strong>Eventual Consistency</strong> enables the use of patterns like <strong>Store &amp; Forward</strong></p>
-</aside>
-<table><tr><td style="vertical-align:top;">
-<blockquote>
-<p>Get it safe, <strong>then</strong> get it done</p>
-</blockquote>
-<ul>
-<li>Do no work until the data is persisted</li>
-<li>Verify the message is <em>well-formed</em></li>
-<li>Do not verify the message is <em>valid</em> if that requires work</li>
-<li>Once stored, return &quot;Accepted&quot;
-<ul>
-<li>i.e. HTTP 202</li>
-</ul>
-</li>
-</ul>
-
-</td>
-<td style="text-align: left;">
-<img src="img/be500c66-beb1-4d2f-a3c5-0ddbb134d078.jpg" alt="SafetyFirst 800x800.jpg" />
-</td>
-</tr></table></section>
-
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
 <a id="13484169-00f0-4e62-8063-d59c2cd456a5"><h1>Consistency</h1></a>
 <!-- Layout:ImageRight -->
 <!-- ContentItem:d3fb6d14-c4b9-4f9e-ab79-9f18dafb78d3 -->
@@ -783,21 +722,6 @@ obey the system's rules for that data.</p>
 </td>
 <td style="text-align: left;">
 <img src="img/d3fb6d14-c4b9-4f9e-ab79-9f18dafb78d3.jpg" alt="Consistency Flipped 800x800.jpg" />
-</td>
-</tr></table></section>
-
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="facb7b59-0cc0-491d-89b5-1404cf72fe47"><h1>Consistency Conversation</h1></a>
-<!-- Layout:ImageRight -->
-<!-- ContentItem:92b88f90-ee0a-4679-b889-0c2fc10b30d1 -->
-<!-- ContentItem:2d188e35-ae3d-4bbd-8f47-33ed9642681a -->
-
-<table><tr><td style="vertical-align:top;">
-<p>Development teams should have conversations around <strong>Consistency</strong> that are primarily focused around making certain that the system is assumed to be eventually consistency throughout.</p>
-
-</td>
-<td style="text-align: left;">
-<img src="img/2d188e35-ae3d-4bbd-8f47-33ed9642681a.jpg" alt="Software Engineering Discussion 800x800.jpg" />
 </td>
 </tr></table></section>
 
@@ -871,67 +795,6 @@ obey the system's rules for that data.</p>
 </tr></table></section>
 
 <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="7125f414-f771-4688-a0a0-6a9e6a739a7c"><h1>Bounded Context</h1></a>
-<!-- Layout:ImageRight -->
-<!-- ContentItem:af0ab4db-1ed4-4b0e-8498-a1771d4f0e6f -->
-<!-- ContentItem:682becc8-8e0a-4e76-8927-ba278a950f8a -->
-<aside class="notes"><p>If we do a good job of defining our Bounded Contexts, we'll have fewer conflicts and less confusion.
-However, this is not the only kind of Context we need to care about. We also need to consider the Execution Context.</p>
-</aside>
-<table><tr><td style="vertical-align:top;">
-<blockquote>
-<p>A single business grammar</p>
-</blockquote>
-<ul>
-<li>Every term has exactly one meaning</li>
-<li>Example: <strong>Bus</strong>
-<ul>
-<li>Work Order Context: A vehicle needing diagostics or repair
-<ul>
-<li>Service Time</li>
-<li>Repair History</li>
-</ul>
-</li>
-<li>Inventory Context: A depreciable asset
-<ul>
-<li>In-Service date</li>
-<li>Manufacturer and Type</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>Terms are captured in <strong>Ubiquitous Language</strong></li>
-</ul>
-
-</td>
-<td style="text-align: left;">
-<img src="img/af0ab4db-1ed4-4b0e-8498-a1771d4f0e6f.jpg" alt="Bounded Context 800x800 - Text Blurred.jpg" />
-</td>
-</tr></table></section>
-
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="7c4c39d7-7ed3-4fcc-85eb-b21dc391732e"><h1>Execution Context</h1></a>
-<!-- Layout:ImageRight -->
-<!-- ContentItem:ca248b91-cd03-488d-a295-c87123493eea -->
-<!-- ContentItem:1cbfb21f-dcd8-427e-b3b8-e854ab7568f2 -->
-
-<table><tr><td style="vertical-align:top;">
-<ul>
-<li><p>The unit of work of all services</p>
-</li>
-<li><p>The life-cycle of a single request</p>
-</li>
-<li><p>The key to service reliability</p>
-</li>
-</ul>
-
-</td>
-<td style="text-align: left;">
-<img src="img/ca248b91-cd03-488d-a295-c87123493eea.jpg" alt="Execution Context - Silicon City 800x800.jpg" />
-</td>
-</tr></table></section>
-
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
 <a id="11957b1a-6696-440a-b626-e88c740de862"><h1>Two At-A-Time</h1></a>
 <!-- Layout:ImageRight -->
 <!-- ContentItem:44137a8e-424d-42d5-8af4-efd28828c797 -->
@@ -959,7 +822,12 @@ However, this is not the only kind of Context we need to care about. We also nee
 <!-- Layout:ImageRight -->
 <!-- ContentItem:32ed5b1f-b0ee-4e5c-a6ec-6dffc9a7705f -->
 <!-- ContentItem:df31491f-a94c-48bb-add1-781d499f2c67 -->
-
+<aside class="notes"><ul>
+<li>Idempotence: repeating an operation has the same effect as executing it once</li>
+<li>Critical for systems to remain reliable over time</li>
+<li>Can be easy to test for</li>
+</ul>
+</aside>
 <table><tr><td style="vertical-align:top;">
 <blockquote>
 <p>We should make our services idempotent when reasonable to do so</p>
@@ -985,43 +853,6 @@ However, this is not the only kind of Context we need to care about. We also nee
 </td>
 <td style="text-align: left;">
 <img src="img/df31491f-a94c-48bb-add1-781d499f2c67.jpg" alt="Idempotence is Golden 800x800.jpg" />
-</td>
-</tr></table></section>
-
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="4c5a9302-4513-4fde-bbb4-5d0cd8717f12"><h1>Context</h1></a>
-<!-- Layout:ImageRight -->
-<!-- ContentItem:779f277d-6251-442a-a081-9877eabd09d3 -->
-<!-- ContentItem:605ce389-8769-497b-b6c0-b6421e37ecd1 -->
-
-<table><tr><td style="vertical-align:top;">
-<blockquote>
-<p>We must define our Bounded Contexts well and defend our Execution contexts</p>
-</blockquote>
-<ul>
-<li>Utilize Event Storming</li>
-<li>Avoid Dual-Writes</li>
-<li>Leverage Idempotence when possible</li>
-</ul>
-
-</td>
-<td style="text-align: left;">
-<img src="img/605ce389-8769-497b-b6c0-b6421e37ecd1.jpg" alt="Context 800x800.jpg" />
-</td>
-</tr></table></section>
-
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="73c07295-0310-43ec-97b0-91c7f5009f84"><h1>Context Conversation</h1></a>
-<!-- Layout:ImageRight -->
-<!-- ContentItem:2d3ac854-678b-46de-aca5-7a2561d377b8 -->
-<!-- ContentItem:2d188e35-ae3d-4bbd-8f47-33ed9642681a -->
-
-<table><tr><td style="vertical-align:top;">
-<p>Development teams should have conversations around <strong>Context</strong> that are primarily focused around the tools and techniques that they intend to use to define their <strong>Bounded Contexts</strong> and to avoid the <strong>Dual-Writes Anti-Pattern</strong>.</p>
-
-</td>
-<td style="text-align: left;">
-<img src="img/2d188e35-ae3d-4bbd-8f47-33ed9642681a.jpg" alt="Software Engineering Discussion 800x800.jpg" />
 </td>
 </tr></table></section>
 
@@ -1090,7 +921,11 @@ However, this is not the only kind of Context we need to care about. We also nee
 <!-- Layout:ImageRight -->
 <!-- ContentItem:ebd8cf04-3f82-41cf-8a25-34fce97a9f58 -->
 <!-- ContentItem:86c99348-c1bb-4ad3-9263-d7a5efd93227 -->
-<aside class="notes"><p>Empowering innovation in the shadows, while ensuring stability in the spotlight</p>
+<aside class="notes"><p>If we are to &quot;move fast and break things&quot; we need to be sure we aren't
+breaking things for others.</p>
+<blockquote>
+<p>Empowering innovation in the shadows, while ensuring stability in the spotlight</p>
+</blockquote>
 </aside>
 <table><tr><td style="vertical-align:top;">
 <blockquote>
@@ -1110,43 +945,6 @@ However, this is not the only kind of Context we need to care about. We also nee
 </td>
 <td style="text-align: left;">
 <img src="img/86c99348-c1bb-4ad3-9263-d7a5efd93227.jpg" alt="Canonical vs Public Contract 800x800.jpg" />
-</td>
-</tr></table></section>
-
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="a2b0645b-82fa-4f4b-9a76-fec333a55121"><h1>Contract</h1></a>
-<!-- Layout:ImageRight -->
-<!-- ContentItem:efe99832-7076-401b-9a5d-994c1d6654de -->
-<!-- ContentItem:a38df767-f62f-44dd-ad9c-d3d16e0bf0d3 -->
-
-<table><tr><td style="vertical-align:top;">
-<blockquote>
-<p>Once a message is defined, all stakeholders have a compatibility expectation</p>
-</blockquote>
-<ul>
-<li>Protect your internal, isolated stream for rapid iteration</li>
-<li>Use upstream contracts to bring external data to local stores</li>
-<li>Avoid creating predicate queries for downstream use</li>
-</ul>
-
-</td>
-<td style="text-align: left;">
-<img src="img/a38df767-f62f-44dd-ad9c-d3d16e0bf0d3.jpg" alt="Contract 800x800.jpg" />
-</td>
-</tr></table></section>
-
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="353e4db9-46e2-48e1-a9a4-c84d90a73bda"><h1>Contract Conversation</h1></a>
-<!-- Layout:ImageRight -->
-<!-- ContentItem:99d57001-35e4-4cbe-91f1-be53793b387d -->
-<!-- ContentItem:2d188e35-ae3d-4bbd-8f47-33ed9642681a -->
-
-<table><tr><td style="vertical-align:top;">
-<p>Development teams should have conversations around <strong>Contract</strong> that are primarily focused around creating processes that define any integration contracts for both upstream and downstream services, and serve to defend their internal data representations and implementations against any external consumers.</p>
-
-</td>
-<td style="text-align: left;">
-<img src="img/2d188e35-ae3d-4bbd-8f47-33ed9642681a.jpg" alt="Software Engineering Discussion 800x800.jpg" />
 </td>
 </tr></table></section>
 
@@ -1171,7 +969,13 @@ However, this is not the only kind of Context we need to care about. We also nee
 <!-- Layout:ImageRight -->
 <!-- ContentItem:73aa71d6-38b8-4371-8032-4dd675a53d4d -->
 <!-- ContentItem:369fd7f0-c323-4431-8d46-73283ed5729f -->
-
+<aside class="notes"><p>Murphy is alive and well in Software Engineering.</p>
+<ul>
+<li>Commodity hardware will fail</li>
+<li>Networks will partition</li>
+</ul>
+<p>Agents can already help here by simulating failures by mutating code</p>
+</aside>
 <table><tr><td style="vertical-align:top;">
 <blockquote>
 <p>Software will fail -- in the worst possible way and at the worst possible time</p>
@@ -1199,7 +1003,9 @@ However, this is not the only kind of Context we need to care about. We also nee
 <!-- Layout:ImageRight -->
 <!-- ContentItem:db2649e9-fe50-4162-8520-12679a5a6cdb -->
 <!-- ContentItem:26339b72-efe3-4417-8386-97c3a14588de -->
-<aside class="notes"><p>Thought experiments are useful, but you cannot really know how a system will respond to different types of failures until you have those failures in production. Historically, such &quot;tests&quot; have occurred at random, at the whim of the infrastructure, and usually at the worst possible time. Instead of leaving these things to chance, tools like <em>Chaos Monkey</em> can be used to simulate failures in production, and can be configured to create these failures during times where the appropriate support engineers are available and ready to respond if necessary.</p>
+<aside class="notes"><p>All of these tools are automatable to a degree. Ideally, we can make as many of them as possible
+part of our build process.</p>
+<p>FMEA (Failure Modes and Effects Analysis) : helps identify potential failure points and their impact on the system.</p>
 </aside>
 <table><tr><td style="vertical-align:top;">
 <blockquote>
@@ -1209,7 +1015,7 @@ However, this is not the only kind of Context we need to care about. We also nee
 <li><p>Analytical Testing</p>
 <ul>
 <li>FMEA</li>
-<li>Virtual Chaos Engineering</li>
+<li>Chaos Engineering (virtual &amp; physical)</li>
 </ul>
 </li>
 <li><p>Empirical Testing</p>
@@ -1233,8 +1039,21 @@ However, this is not the only kind of Context we need to care about. We also nee
 <!-- Layout:ImageRight -->
 <!-- ContentItem:28b52774-c513-4c50-b22f-04015b56ddd7 -->
 <!-- ContentItem:9072da1a-3061-43fa-8381-c752d62c059e -->
-<aside class="notes"><p>Chaos engineering exposes failures, but a well-architected system also needs a way to recover from them without an operator intervening every time. Synchronous retries can handle transient failures, provided they are bounded and use backoff so they do not amplify an outage.
-When work can be asynchronous, durable messaging can decouple a consumer from its dependencies in time. If processing fails, roll back the processing transaction or leave the message unacknowledged so it can be redelivered, according to the messaging system's guarantees. Idempotent handling protects against duplicate delivery. Monitor consumer lag and alert when recovery stalls, since a growing backlog is not self-healing. This approach is often preferable for work that can tolerate delay, but it does not replace synchronous recovery where an immediate answer is required.</p>
+<aside class="notes"><p>Well-architected systems need a way to recover from failures without
+an operator intervening. Synchronous retries must be bounded,
+use backoff circuit breakers so they don't amplify outages.</p>
+<p>Durable messaging is almost-always the best mechanism for achieving
+self-healing in asynchronous systems.</p>
+<hr />
+<p>When work can be asynchronous, durable messaging can decouple a consumer
+from its dependencies in time. If processing fails, roll back the
+processing transaction or leave the message unacknowledged so it can be
+redelivered, according to the messaging system's guarantees. Idempotent
+handling protects against duplicate delivery. Monitor consumer lag and
+alert when recovery stalls, since a growing backlog is not self-healing.
+This approach is often preferable for work that can tolerate delay, but
+it does not replace synchronous recovery where an immediate answer is
+required.</p>
 </aside>
 <table><tr><td style="vertical-align:top;">
 <ul>
@@ -1256,21 +1075,6 @@ When work can be asynchronous, durable messaging can decouple a consumer from it
 </td>
 <td style="text-align: left;">
 <img src="img/9072da1a-3061-43fa-8381-c752d62c059e.png" alt="SelfHealingSystems-800x800.png" />
-</td>
-</tr></table></section>
-
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="df3acbee-d4d6-4629-add4-046c83bcef71"><h1>Chaos Conversation</h1></a>
-<!-- Layout:ImageRight -->
-<!-- ContentItem:6e7e2e26-aeeb-4396-b360-19a67755ac95 -->
-<!-- ContentItem:2d188e35-ae3d-4bbd-8f47-33ed9642681a -->
-
-<table><tr><td style="vertical-align:top;">
-<p>Development teams should have conversations around <strong>Chaos</strong> that are primarily focused around  procedures for identifying and remediating possible failure points in the application.</p>
-
-</td>
-<td style="text-align: left;">
-<img src="img/2d188e35-ae3d-4bbd-8f47-33ed9642681a.jpg" alt="Software Engineering Discussion 800x800.jpg" />
 </td>
 </tr></table></section>
 
@@ -1345,21 +1149,6 @@ the key operational data needed for effective decision-making and system improve
 </tr></table></section>
 
 <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="54326c65-4f4c-4d7e-a493-bb7709134b72"><h1>Competencies Conversation</h1></a>
-<!-- Layout:ImageRight -->
-<!-- ContentItem:632bc833-3208-4a20-a539-a3a14eef41df -->
-<!-- ContentItem:d76d27ef-b714-4747-983c-d3cb38079d0a -->
-
-<table><tr><td style="vertical-align:top;">
-<p>Development teams should have conversations around <strong>Competencies</strong> that are primarily focused around  what systems, sub-systems, and components should be built, which should be installed off-the-shelf, and what libraries or infrastructure capabilities should be utilized.</p>
-
-</td>
-<td style="text-align: left;">
-<img src="img/d76d27ef-b714-4747-983c-d3cb38079d0a.jpg" alt="Software Engineering Discussion 800x800.jpg" />
-</td>
-</tr></table></section>
-
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
 
 <a id="7dd59034-86d7-4fce-bf1d-5e10bc0c0a06"><h1>Competencies Questions</h1></a>
 <!-- Layout:FullPage -->
@@ -1376,21 +1165,6 @@ the key operational data needed for effective decision-making and system improve
 
 </section>
 
-
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="b311a816-c1d2-42fc-b427-6f051a055337"><h1>Coalescence Conversation</h1></a>
-<!-- Layout:ImageRight -->
-<!-- ContentItem:aab7cbaf-8138-45e9-9bbe-630be83d3f86 -->
-<!-- ContentItem:d76d27ef-b714-4747-983c-d3cb38079d0a -->
-
-<table><tr><td style="vertical-align:top;">
-<p>Development teams should have conversations around <strong>Coalescence</strong> that are primarily focused around what data streams are available that provide insight into the system, and how to make them  available easily to all who might need them.</p>
-
-</td>
-<td style="text-align: left;">
-<img src="img/d76d27ef-b714-4747-983c-d3cb38079d0a.jpg" alt="Software Engineering Discussion 800x800.jpg" />
-</td>
-</tr></table></section>
 
 <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
 
@@ -1694,9 +1468,9 @@ formal model would not replace checking the implemented system.</p>
 </tr></table></section>
 
 <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/6cbb7b95-26c4-4055-89c8-ff99d34b99ab.png'>
-<a id="90dae9d2-8976-40f3-b073-31e79693dbf0"><h1>Resources</h1></a>
+<a id="4542907a-9bdb-47bc-a3ac-d73f447b42b2"><h1>Resources</h1></a>
 <!-- Layout:ImageRight -->
-<!-- ContentItem:a1963e75-316e-407b-9c3e-31bda89ddc3c -->
+<!-- ContentItem:e1429f59-429b-4bcd-bae6-f7d99c05d3a3 -->
 <!-- ContentItem:bdc39acc-279b-ccaa-f87c-27b72aaee6ad -->
 
 <table><tr><td style="vertical-align:top;">
