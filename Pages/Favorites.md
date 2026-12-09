@@ -47,8 +47,8 @@ I like to describe myself as the kind of person who has a list of his favorite p
 1. Johannes Kepler
 1. René Descartes
 1. George Boole
-1. Carl Friedrich Gauss
 1. Grace Hopper
+1. Carl Friedrich Gauss
 
 * Other notables: Blaise Pascal, Daphne Koller, Grady Booch, Evelyn Berezin, Pascal Van Hentenryck
 
