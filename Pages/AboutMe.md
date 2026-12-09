@@ -28,21 +28,21 @@ lots of interesting and exciting projects.
 
 ### What I Do
 
-My work primarily revolves around building distributed systems, generally using
-Microsoft technologies like Azure and Aspire in C#, SQL Server and Cosmos DB,
-however, I'm also adept at creating solutions that leverage tools like Kafka
-and Redis.
-
-I specialize in designing and developing **reliable** integrated systems,
-especially using the Microservices pattern via Kafka or Azure Service Bus. My
-goal is to create systems that are self-healing to help protect our developers'
-nights and weekends from support calls.
+My work primarily revolves around building distributed systems that are
+reliable and self-healing so that they protect our developers' nights
+and weekends. I prefer using the Microservices pattern to create Sagas
+that are choreographed using Apache Kafka. I also created the
+[Critical C's](https://cognitiveinheritance.com/CriticalCs) framework
+to assist development teams in determining which aspects of distributed
+systems development they need to consider for their projects.
 
 Over the years, I've worked in the Optimization and AI space, utilizing Gurobi
 and Google's OR-Tools to solve interesting problems. More recently, I've been
-exploring the potential of Large Language Models like OpenAI in Azure, focused on
+exploring the potential of Large Language Models, focused on
 using the amazing capabilities of those technologies while maintaining fair and
-transparent applications for my customers and users.
+transparent applications for my customers and users, and developing
+deterministic guardrails to allow more autonomous operation within
+the software engineering process.
 
 ### Community Speaker
 
@@ -162,5 +162,5 @@ Mastodon.
 ### Let's Connect
 
 I love connecting with like-minded people! The best way to reach me is
-on [Mastodon](https://fosstodon.org/@bsstahl). Feel free to drop a 
+on [Mastodon](https://fosstodon.org/@bsstahl). Feel free to drop a
 message – I'd love to chat!
