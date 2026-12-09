@@ -9,8 +9,8 @@ name:
 - Johannes Kepler
 - René Descartes
 - George Boole
-- Carl Friedrich Gauss
 - Grace Hopper
+- Carl Friedrich Gauss
 - Blaise Pascal
 - Daphne Koller
 - Grady Booch
