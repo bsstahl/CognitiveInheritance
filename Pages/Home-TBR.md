@@ -51,7 +51,7 @@ categories: []
 ### Development
 
 * [Thinking in Systems - Donella H Meadows](https://bookshop.org/p/books/thinking-in-systems-international-bestseller-donella-meadows/fea83b2e43c07e9a?ean=9781603580557&next=t)
-* [Signals & Levers: Systems Thinking Tools to Unblock Software Delivery - Elisabeth Hendrickson & Joel Tosi](https://bookshop.org/p/books/signals-levers-systems-thinking-tools-to-unblock-software-delivery-elisabeth-hendrickson/bf2d9d17012f909f)
+* [The Cynefin Co. Field Guide](https://thecynefin.co/the-cynefin-field-guide/)
 * [Residues: Time, Uncertainty and Change in Software Architecture - Barry O'Reilly](https://leanpub.com/residuality)
 * [Patterns Failed - Why Should We Care by Brian Marick](https://www.deconstructconf.com/2017/brian-marick-patterns-failed-why-should-we-care)
 * [Make Illegal States Unrepresentable! - Domain-Driven Design w/ TypeScript | Khalil Stemmler](https://khalilstemmler.com/articles/typescript-domain-driven-design/make-illegal-states-unrepresentable/)
