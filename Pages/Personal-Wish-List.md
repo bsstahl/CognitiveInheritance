@@ -26,7 +26,6 @@ I prefer shirts sized *2XLT*, but if that is unavailable, *3XL* will usually wor
 
 * [Long-Sleeve Pocket T-Shirt (Carbon Heather)](https://www.carhartt.com/product/K126/loose-fit-heavyweight-long-sleeve-pocket-t-shirt)
 * [Long-Sleeve Pocket T-Shirt (Port)](https://www.carhartt.com/product/K126/loose-fit-heavyweight-long-sleeve-pocket-t-shirt)
-* [Long-Sleeve Pocket T-Shirt (Black)](https://www.carhartt.com/product/K126/loose-fit-heavyweight-long-sleeve-pocket-t-shirt)
 * [Long-Sleeve Pocket T-Shirt (Navy)](https://www.carhartt.com/product/K126/loose-fit-heavyweight-long-sleeve-pocket-t-shirt)
 * [Short-Sleeve Pocket T-Shirt (Bluestone)](https://www.carhartt.com/product/K87/loose-fit-heavyweight-short-sleeve-pocket-t-shirt)
 * [Short-Sleeve Pocket T-Shirt (Dark Spice Red)](https://www.carhartt.com/product/K87/loose-fit-heavyweight-short-sleeve-pocket-t-shirt)
@@ -50,19 +49,29 @@ donated, so if you go that route, please only pick from the ones listed.
 * [How Minds Change - David McRaney](https://bookshop.org/p/books/how-minds-change-the-surprising-science-of-belief-opinion-and-persuasion-david-mcraney/031f155ef89e95e8?ean=9780593190296&next=t)
 * [Residues: Time, Uncertainty and Change in Software Architecture - Barry O'Reilly](https://leanpub.com/residuality)
 * [Notes on Complexity - Neil Theise](https://bookshop.org/p/books/notes-on-complexity-a-scientific-theory-of-connection-consciousness-and-being-neil-theise/913d94ca3e69e40d?ean=9781954118256&next=t&next=t)
-* [Developer Relations Activity Patterns - Neward, McAllister, Neal, Woodruff](https://www.amazon.com/Developer-Relations-Activity-Patterns-Management/dp/B0FJWPD3CQ)
-* [The Cuckoo's Egg - Cliff Stoll](https://bookshop.org/p/books/the-cuckoo-s-egg-cliff-stoll/ce011b13b37dab41?ean=9781416507789&bkshp-astro=t)
 * [The Meme Machine - Susan Blackmore](https://bookshop.org/p/books/the-meme-machine-susan-blackmore/c767d684ab0a616c?ean=9798200329977&bkshp-astro=t)
+* [The Imposter's Roadmap - Rob Conery](https://sales.bigmachine.io/roadmap/?ck_subscriber_id=2617970493&utm_source=convertkit&utm_medium=email&utm_campaign=The%20Happiness%20and%20Terror%20of%20Shipping%20-%2014027651)
+* [Developer Relations Activity Patterns - Neward, McAllister, Neal, Woodruff](https://bookshop.org/p/books/developer-relations-activity-patterns-a-unified-approach-to-devrel-dx-and-community-management-chris-woodruff/4fb892256a46c699?ean=9798868818943)
+* [The Cuckoo's Egg - Cliff Stoll](https://bookshop.org/p/books/the-cuckoo-s-egg-cliff-stoll/ce011b13b37dab41?ean=9781416507789&bkshp-astro=t)
 
 #### Fiction
 
 * [Constituent Service - John Scalzi](https://bookshop.org/p/books/constituent-service-john-scalzi/da2be810dcf54905?ean=9781645242840&next=t)
-* [Marooned in Realtime - Vernor Vinge](https://bookshop.org/p/books/marooned-in-realtime-vernor-vinge/6b890d67ab1359f1?ean=9781429915120&next=t)
+* [The Collected Stories of Arthur C. Clarke](https://bookshop.org/p/books/the-collected-stories-of-arthur-c-clarke-arthur-c-clarke/d30e2e19cf298a49?ean=9780312878603&next=t) - including "The Nine Billion Names of God"
+
+#### From Carl Sagan's Astronomy 409 Reading List
+
+* [On Liberty - John Stuart Mill](https://bookshop.org/p/books/on-liberty-john-stuart-mill-john-stuart-mill/6d83771a29c3cfeb?ean=9781542500135&next=t)
+* [Science and Unreason - Radner & Radner](https://archive.org/details/scienceunreason00dais)
+* [Extroaordinary Popular Delusions and the Madness of Crowds - Charles MacKay](https://bookshop.org/p/books/extraordinary-popular-delusions-and-the-madness-of-crowds-all-volumes-complete-and-unabridged-charles-mackay/ad8bbba8d4674f83?ean=9781387890408&next=t)
+* [Attacking Faulty Reasoning: A Practical Guide to Fallacy-Free Arguments - T. Edward Damer](https://www.thriftbooks.com/w/attacking-faulty-reasoning-a-practical-guide-to-fallacy-free-arguments_t-edward-damer/307811/?resultid=973f1220-72b1-4fb8-b942-15fa0fcc40ca#edition=3400877&idiq=2505546)
+* [Science and the Paranormal - Abell & Singer, eds.](https://www.thriftbooks.com/w/science-and-paranormal/979806/?resultid=1ba69264-4468-4b15-b052-134c60cf9960#edition=4241544&idiq=8427828)
+* [Flim-Flam: Psychics, ESP, Unicorns and other Delusions](https://bookshop.org/p/books/flim-flam-psychics-esp-unicorns-and-other-delusions-james-randi-founder-of-the-james-rand/ddf8194ba51cca17?ean=9781633888586&next=t)
+* [An Introduction to Logic - Wayne A Davis](https://www.thriftbooks.com/w/an-introduction-to-logic_wayne-a-davis/8858521/?resultid=6e66c863-c7c7-4c1f-9009-c6f453d38fee#edition=58753313&idiq=43535627)
 
 ### Uncategorized Stuff
 
 * [EFF License Plate Frame](https://shopeff.org/products/no-tracking-license-plate-frame)
-* [Red Wine Glasses](https://www.riedel.com/en-us/riedel-ouverture-red-wine/640800000)
 
 ### Expensive - Ignore these
 
