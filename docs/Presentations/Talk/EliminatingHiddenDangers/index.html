@@ -13,11 +13,19 @@
     <!-- Theme used for syntax highlighting of code -->
     <link rel="stylesheet" href="plugin/highlight/monokai.css">
 
+    <!-- Hide the footers on slides marked with data-state="hide-footer" -->
+    <style>
+        .reveal-viewport.hide-footer .footer-left,
+        .reveal-viewport.hide-footer .footer-right {
+            display: none;
+        }
+    </style>
+
 </head>
 <body>
     <div class="reveal">
         <div class="slides">
-            <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/abdaee13-6459-4a2e-bc08-d8e668a5c3e0.png'>
+            <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/abdaee13-6459-4a2e-bc08-d8e668a5c3e0.png' data-state="hide-footer">
 <aside class="notes"><p>Title Slide</p>
 </aside>
 <a id="206d6090-4db0-4bdf-aac9-e86c3cd34d8b">&nbsp;</a>
@@ -42,13 +50,13 @@ Please ping me on Mastodon to tell me where I messed-up with this list, or this 
 <li>Richard Feynman</li>
 <li>Marie Curie</li>
 <li>Nikola Tesla</li>
+<li>Robert Goddard</li>
 <li>Albert Einstein</li>
-<li>Neil deGrasse Tyson</li>
 <li>Niels Bohr</li>
-<li>Galileo Galilei</li>
-<li>Michael Faraday</li>
+<li>Neil deGrasse Tyson</li>
+<li>Edwin Hubble</li>
 </ol>
-<p><em>Other notables</em>: Stephen Hawking, Edwin Hubble, Leonard Susskind, Christiaan Huygens</p>
+<p><em>Other notables</em>: Christiaan Huygens, Michael Faraday, Stephen Hawking, Leonard Susskind</p>
 
 </td>
 <td style="vertical-align:top;">
@@ -142,26 +150,27 @@ GiveCamps are weekend events where we put a bunch of software creators in a room
 
 
 <section data-transition="slide-in fade-out" data-background-transition="fade-in fade-out" data-background='img/c14fe415-62ac-4886-ad41-3047cc8e4ecd.png'>
-<a id="3368f6e8-5a63-4b43-99c5-d286e94f19f8"><h1>Simple Example</h1></a>
+<a id="3368f6e8-5a63-4b43-99c5-d286e94f19f8"><h1>Two Actions that Result in Changes</h1></a>
 <!-- Layout:ImageRight -->
 <!-- ContentItem:95571f29-2b79-4b3b-a861-1a9461c93eb7 -->
-<!-- ContentItem:cf9efad0-cad0-4208-8489-8a3dc644fbb0 -->
-<aside class="notes"><p>Let's keep it as simple as possible and ignore network and
-hardware failures for now.</p>
+<!-- ContentItem:96ad8e5c-06a6-4646-bbfb-84404a8fe6ea -->
+<aside class="notes"><p>Let's start with a demo of the simplest possible workflow, where we do only 2 things:</p>
+<ul>
+<li>Send a message</li>
+<li>Update a DB</li>
+</ul>
+<p>We'll use a bus-maintenance domain for this presentation where, when the bus pulls into the garage,
+it sends telemetry data to the system which might need to create a workorder and notify the mfg.</p>
 </aside>
 <table><tr><td style="vertical-align:top;">
 <ul>
-<li><p>Two Actions that Result in Changes</p>
-<ul>
-<li>A - Send an eMail Message</li>
-<li>B - Write the results to a DB</li>
-</ul>
-</li>
+<li>A - Update application data</li>
+<li>B - Notify the Vendor</li>
 </ul>
 
 </td>
 <td style="text-align: left;">
-<img src="img/cf9efad0-cad0-4208-8489-8a3dc644fbb0.png" alt="TwoActions-800x800.png" />
+<img src="img/96ad8e5c-06a6-4646-bbfb-84404a8fe6ea.png" alt="Bus Work Order System - Monolith.png" />
 </td>
 </tr></table></section>
 
@@ -373,7 +382,7 @@ hardware failures for now.</p>
 
 
 <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/c14fe415-62ac-4886-ad41-3047cc8e4ecd.png'>
-<a id="11957b1a-6696-440a-b626-e88c740de862"><h1>Two At-A-Time</h1></a>
+<a id="11957b1a-6696-440a-b626-e88c740de862"><h1>Two At-A-Time (Context)</h1></a>
 <!-- Layout:ImageRight -->
 <!-- ContentItem:44137a8e-424d-42d5-8af4-efd28828c797 -->
 <!-- ContentItem:43065c72-170a-4000-a11e-96a570dd703b -->
@@ -540,7 +549,7 @@ This is, &quot;Save the Context, Save the App&quot;.</p>
 </section>
 
 
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/63e65212-8145-4d43-a513-a1de1b042f9b.jpg'>
+<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/63e65212-8145-4d43-a513-a1de1b042f9b.jpg' data-state="hide-footer">
 
 <a id="9d38d943-71ad-4212-9df0-2bb98db56df6"><h1>Demo</h1></a>
 <!-- Layout:FullPage -->
@@ -551,15 +560,22 @@ This is, &quot;Save the Context, Save the App&quot;.</p>
 
 
 <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/c14fe415-62ac-4886-ad41-3047cc8e4ecd.png'>
-<aside class="notes"><p>Outbox guarantees every unique update will be seen by the downstream consumers</p>
-</aside>
 <a id="5c533090-2711-49c9-8b4c-5ea4a3805238"><h1>Outbox Pattern</h1></a>
-<!-- Layout:FullPage -->
+<!-- Layout:ImageRight -->
 <!-- ContentItem:5d82c5d7-a633-447f-bce6-1f53567dc1a5 -->
+<!-- ContentItem:624924ab-b242-4971-be13-680a0a3ab0fe -->
+<aside class="notes"><ul>
+<li><p>Outbox guarantees every unique update will be seen by the downstream consumers</p>
+</li>
+<li><p>It does not guarantee exactly-once delivery to the downstream consumers (at-least once)</p>
+</li>
+</ul>
+</aside>
+<table><tr><td style="vertical-align:top;">
 <ul>
 <li><p>Advantages</p>
 <ul>
-<li>Persist quickly</li>
+<li>Persist first, then act</li>
 <li>Captures every update</li>
 <li>Uses familiar tech</li>
 </ul>
@@ -568,15 +584,22 @@ This is, &quot;Save the Context, Save the App&quot;.</p>
 <ul>
 <li>Hard to scale</li>
 <li>Harder to fanout than other patterns</li>
+<li>Adds weight to the persistence (trx)</li>
 <li>Uses DB as a queue</li>
-<li>Adds weight to the persistance (trx)</li>
-<li>Still susceptible to errors on commit</li>
+</ul>
+</li>
+<li><p>Delivery Types</p>
+<ul>
+<li>Typically <em>at-least once</em> delivery</li>
 </ul>
 </li>
 </ul>
 
-</section>
-
+</td>
+<td style="text-align: left;">
+<img src="img/624924ab-b242-4971-be13-680a0a3ab0fe.svg" alt="TransactionalOutbox-Database-800px.svg" />
+</td>
+</tr></table></section>
 
 <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/c14fe415-62ac-4886-ad41-3047cc8e4ecd.png'>
 <aside class="notes"><p>Notice: Same goal as Outbox.</p>
@@ -594,7 +617,7 @@ This is, &quot;Save the Context, Save the App&quot;.</p>
 </section>
 
 
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/63e65212-8145-4d43-a513-a1de1b042f9b.jpg'>
+<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/63e65212-8145-4d43-a513-a1de1b042f9b.jpg' data-state="hide-footer">
 
 <a id="3b7f5c26-9093-4adf-944b-ee0777195ef5"><h1>Demo</h1></a>
 <!-- Layout:FullPage -->
@@ -605,28 +628,39 @@ This is, &quot;Save the Context, Save the App&quot;.</p>
 
 
 <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/c14fe415-62ac-4886-ad41-3047cc8e4ecd.png'>
-
 <a id="41fe695a-cd44-4be0-bcfe-cd9b7a72686f"><h1>Cosmos CDC</h1></a>
-<!-- Layout:FullPage -->
+<!-- Layout:ImageRight -->
 <!-- ContentItem:d4b7b5ee-f5e9-426a-8d6d-251744b56baf -->
+<!-- ContentItem:0595294f-8f9c-4e1d-8b6b-ee75ea076695 -->
+<aside class="notes"><p>Cosmos DB exposes committed item changes through its managed change feed. The diagram represents that feed as a logical database-managed change log, not a second table written by the application or direct access to a physical transaction log. A background consumer reads changes asynchronously and runs the downstream action after the database write has committed. Unlike the outbox pattern, the application does not insert a separate message alongside the business update. Which changes are available depends on the change-feed mode, so this does not imply that every intermediate update is captured. Many other databases offer change-data-capture mechanisms with similar goals.</p>
+</aside>
+<table><tr><td style="vertical-align:top;">
 <ul>
 <li><p>Advantages</p>
 <ul>
-<li>Persist quickly</li>
+<li>Persist first, then act</li>
 <li>Easy to scale</li>
 <li>Easy to fanout</li>
+<li>Infrastructure based</li>
 </ul>
 </li>
 <li><p>Disadvantages</p>
 <ul>
-<li>Not guaranteed to capture every update</li>
-<li>Still susceptible to errors on commit</li>
+<li>Some implementations may not capture every update</li>
+</ul>
+</li>
+<li><p>Delivery Types</p>
+<ul>
+<li>Typically <em>at-least once</em> delivery</li>
 </ul>
 </li>
 </ul>
 
-</section>
-
+</td>
+<td style="text-align: left;">
+<img src="img/0595294f-8f9c-4e1d-8b6b-ee75ea076695.svg" alt="CosmosDB-ChangeFeed-800px.svg" />
+</td>
+</tr></table></section>
 
 <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/c14fe415-62ac-4886-ad41-3047cc8e4ecd.png'>
 
@@ -642,7 +676,7 @@ This is, &quot;Save the Context, Save the App&quot;.</p>
 </section>
 
 
-<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/63e65212-8145-4d43-a513-a1de1b042f9b.jpg'>
+<section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/63e65212-8145-4d43-a513-a1de1b042f9b.jpg' data-state="hide-footer">
 
 <a id="4a755282-5d9c-4837-9989-070113fb3092"><h1>Demo</h1></a>
 <!-- Layout:FullPage -->
@@ -683,14 +717,21 @@ This is, &quot;Save the Context, Save the App&quot;.</p>
 <!-- Layout:ImageRight -->
 <!-- ContentItem:6d89e4d2-2ec0-4dfc-85d4-346c3fe76cac -->
 <!-- ContentItem:59ac040f-5264-49b5-9846-8a067137b582 -->
-<aside class="notes"><p>The patterns all solve the same reliability problem: once work is split across independent steps, you must protect against commit-time failure and repeated delivery.</p>
+<aside class="notes"><p>Our friends at Confluent like to float the idea that using these patterns with their
+tooling, we can achieve exactly once delivery. That depends a lot on how much of
+their ecosystem you are willing to use. However, even when the claim holds, it comes
+at the cost of additional complexity, tighter constraints, and a more
+demanding operational model.</p>
+<p>I have yet to run across a use-case where exactly once delivery was strictly necessary.
+It might seem like it at 1st, but once we work at it, and evaluate the costs, I have
+always found &quot;at-least once&quot; delivery to be sufficient.</p>
 </aside>
 <table><tr><td style="vertical-align:top;">
 <ul>
 <li>Persist the data first - then act on it</li>
 <li>CDC &amp; streaming are easy to fan out to N tasks</li>
 <li>Outbox &amp; streaming can provide strong guarantees</li>
-<li>Most are still susceptible to errors on commit</li>
+<li>All are typically <em>at-least once</em> delivery</li>
 </ul>
 <hr />
 <ul>
@@ -725,13 +766,11 @@ This is, &quot;Save the Context, Save the App&quot;.</p>
 
 
 <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/c14fe415-62ac-4886-ad41-3047cc8e4ecd.png'>
-<a id="b3c1e9ff-f00d-407b-b23e-f2a5a0d734ec"><h1>The Saga Pattern</h1></a>
+<a id="b3c1e9ff-f00d-407b-b23e-f2a5a0d734ec"><h1>Coordination - The Saga Patterns</h1></a>
 <!-- Layout:ImageRight -->
 <!-- ContentItem:b4750bbb-c0d1-4396-a470-140d03bb66b3 -->
 <!-- ContentItem:8a250b07-1f5f-4853-a94a-f35e712f492f -->
-<aside class="notes"><p>Sagas are workflows. As such, they are probably best
-managed by using workflow tooling.</p>
-</aside>
+
 <table><tr><td style="vertical-align:top;">
 <blockquote>
 <p>Goal: Trigger an orchestration or Choreography to perform multiple actions reliably</p>
@@ -759,7 +798,13 @@ managed by using workflow tooling.</p>
 </tr></table></section>
 
 <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/c14fe415-62ac-4886-ad41-3047cc8e4ecd.png'>
-
+<aside class="notes"><p>Saga orchestrations are workflows. As such, they are probably best
+managed by using workflow tooling. These do have the advantage of
+having all of the orchestration logic centralized and visible.</p>
+<p>Each of these services does one-and-only-one thing. Consumes a message,
+does work, then produces an output message. It doesn't need to know how
+its output is being used.</p>
+</aside>
 <a id="750c95cb-9e3b-48b8-b7b7-01dd5a91aa4a"><h1>Saga Orchestration</h1></a>
 <!-- Layout:FullPage -->
 <!-- ContentItem:c9ef3b42-43a6-436a-aaf4-89bc241e440f -->
@@ -768,7 +813,10 @@ managed by using workflow tooling.</p>
 
 
 <section data-transition="slide-in slide-out" data-background-transition="fade-in fade-out" data-background='img/c14fe415-62ac-4886-ad41-3047cc8e4ecd.png'>
-<aside class="notes"><p>Whenever it is possible, I prefer a hybrid approach that takes advantage of the best of Saga Choreography, CDC and Streaming.</p>
+<aside class="notes"><p>Whenever possible, I prefer a Choreography of services isolated with CDC and Streaming.</p>
+<p>Again, each of these services does one-and-only-one thing. Consumes a message,
+does work, then produces an output message. It doesn't need to know how
+it's output is being used.</p>
 </aside>
 <a id="e294dd55-5f13-459e-8c14-96e190c904d2"><h1>My Ideal Architecture</h1></a>
 <!-- Layout:FullPage -->
@@ -797,12 +845,21 @@ managed by using workflow tooling.</p>
 
 <table><tr><td style="vertical-align:top;">
 <ul>
-<li>It is impossible to reliable take 2 actions in a single context</li>
-<li>Best practice: Persist immediately, then take other actions</li>
+<li>It is impossible to reliably take 2 actions in a single context</li>
+<li>Leverage Integration Patterns
+<ul>
 <li>Use Outbox, CDC or Streaming to keep operations separate</li>
 <li>Prefer CDC or Streaming for best fanout and scalability</li>
 <li>Consider Sagas to orchestrate or choreograph complex interactions reliably</li>
-<li>Never &quot;add on&quot;</li>
+</ul>
+</li>
+<li>Utilize sensible defaults
+<ul>
+<li>Leverage idempotence whenever possible</li>
+<li>Persist messages immediately, then take other actions</li>
+<li>Avoid &quot;add ons&quot;</li>
+</ul>
+</li>
 </ul>
 
 </td>
